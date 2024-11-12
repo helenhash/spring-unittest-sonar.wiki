@@ -37,7 +37,7 @@ For newer Spring boot version, The spring-boot-starter-test dependency transitiv
     <scope>test</scope>
 </dependency>
 ```
-![image](https://github.com/helenhash/springframework-demo/assets/6938931/46ee850d-edf9-4d13-80f5-c201c8550571)
+![image](https://github.com/helenhash/spring-unittest-sonar/assets/6938931/46ee850d-edf9-4d13-80f5-c201c8550571)
 
 https://howtodoinjava.com/spring-boot2/testing/spring-boot-mockito-junit-example/
 
