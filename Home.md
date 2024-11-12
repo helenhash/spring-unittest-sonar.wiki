@@ -2,3 +2,5 @@
 - [JUnit5, Mockito in Spring boot](https://github.com/helenhash/spring-unittest-sonar/wiki/JUnit5,-Mockito-in-Spring-boot)
 - [Mock vs Spy](https://github.com/helenhash/spring-unittest-sonar/wiki/Mockito-%E2%80%90-Mock-vs-Spy)
 - [Automated Unit Testing Tools - DiffBlue Review](https://github.com/helenhash/spring-unittest-sonar/wiki/Automated-Unit-Testing-Tools-%E2%80%90-DiffBlue-Review)
+- [Sonar & Unit test coverage report](https://github.com/helenhash/spring-unittest-sonar/wiki/SonarQube-&-Unit-Test-Coverage)
+- [Connect Sonar in Jenkins](https://gist.github.com/helenhash/2c616023ff0ddb40d4e5c0e727dc2f69)
