@@ -3,7 +3,7 @@
 "A unit test is a way of testing a unit - the smallest piece of code that can be logically isolated in a system."
 (function, module, component)
 
-![image](https://github.com/helenhash/spring-unittest-sonar/assets/6938931/37a5f860-c376-46c8-84e8-479ccac58842)
+![image](https://github.com/user-attachments/assets/5ba1e5bc-e698-4260-a7cd-000057e352e7)
 
 (Unit testing is a white box technique.)
 https://www.geeksforgeeks.org/levels-of-software-testing/
