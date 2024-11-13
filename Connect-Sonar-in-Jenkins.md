@@ -17,7 +17,7 @@ On Jenkins,
 
 - Setup Sonar Project and get project key, ...
 
-![image](https://gist.github.com/user-attachments/assets/2c5feff6-fc97-417e-806c-ca4594b9a6e1)
+![image](https://github.com/user-attachments/assets/15893c66-5c93-4261-9db3-d6fe8186f214)
  
 #### Config
 
@@ -54,9 +54,9 @@ mvn clean verify sonar:sonar
 
 ### Demo for FreeStyle Project (Using Sonar Scanner Plugin on Jenkins)
 
-In builds Step, add ![image](https://gist.github.com/user-attachments/assets/3891fda8-e8ad-4810-8c97-cacbd2e64c03)
+In builds Step, add ![image](https://github.com/user-attachments/assets/d26f641c-af44-43a8-9e5e-433a4d634b84)
 
-![image](https://gist.github.com/user-attachments/assets/26e3e42a-ccfa-4d7f-ad65-088293155ad9)
+![image](https://github.com/user-attachments/assets/992c60c7-6f6e-4294-88fd-1a8cfa426048)
 
 Now, build and see the result push to sonar report.
 
